@@ -17,7 +17,7 @@ from langchain_core.messages import SystemMessage
 from langgraph.graph import StateGraph, START, MessagesState
 
 from langgraph.prebuilt import ToolNode,tools_condition
-from langgraph.checkpoint.sqlite import SqliteServer
+from langgraph.checkpoint.sqlite import SqliteSaver
 from tools import tools
 
 Path("data").mkdir(exist_ok=True)
@@ -33,7 +33,7 @@ ALLOWED_MODELS={
 
 
 SYSTEM_PROMPT = """
-You are a helpful Agentic AI assistant named BappyGPT similar to ChatGPT.
+You are a helpful Agentic AI assistant nameD ROHITPT similar to ChatGPT.
 
 You can:
 1. Answer normal questions.
