@@ -1,1 +1,20 @@
+# secrets
+.env
 env
+
+# virtual env
+venv/
+.venv/
+
+# python
+__pycache__/
+*.pyc
+
+# local data (sqlite checkpoints, chroma vector store)
+*.db
+*.sqlite3
+chroma*/
+
+# OS / editor
+.DS_Store
+.vscode/
